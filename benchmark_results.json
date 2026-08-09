@@ -1,0 +1,44 @@
+{
+  "run_at": "2026-08-09T01:36:25",
+  "total_topics_tested": 5,
+  "successful_runs": 1,
+  "failed_runs": 4,
+  "avg_runtime_seconds": 97.3,
+  "min_runtime_seconds": 97.3,
+  "max_runtime_seconds": 97.3,
+  "avg_critic_score": 7.5,
+  "runs": [
+    {
+      "topic": "Latest advances in solid-state batteries",
+      "success": true,
+      "elapsed_seconds": 97.35,
+      "critic_score": 7.5,
+      "scraped_chars": 5143,
+      "search_result_chars": 2906
+    },
+    {
+      "topic": "Impact of AI on software engineering jobs",
+      "success": false,
+      "elapsed_seconds": 58.27,
+      "error": "Error response 429 while fetching https://api.mistral.ai/v1/chat/completions: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}"
+    },
+    {
+      "topic": "Recent breakthroughs in quantum computing",
+      "success": false,
+      "elapsed_seconds": 0.23,
+      "error": "Error response 429 while fetching https://api.mistral.ai/v1/chat/completions: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}"
+    },
+    {
+      "topic": "Trends in renewable energy storage",
+      "success": false,
+      "elapsed_seconds": 0.24,
+      "error": "Error response 429 while fetching https://api.mistral.ai/v1/chat/completions: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}"
+    },
+    {
+      "topic": "Advances in large language model efficiency",
+      "success": false,
+      "elapsed_seconds": 0.23,
+      "error": "Error response 429 while fetching https://api.mistral.ai/v1/chat/completions: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}"
+    }
+  ]
+}
